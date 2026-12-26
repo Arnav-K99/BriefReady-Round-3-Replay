@@ -1,8 +1,10 @@
 # BriefReady
 
+This repository carries forward the [BriefReady Round 2 baseline](https://github.com/Arnav-K99/Briefready/commit/e5403700a2b5c29466b53ba2a430efe24e63c253). The hosted link below points to that existing deployment.
+
 BriefReady helps freelancers and project teams turn an informal client request into a specification they can review and an approved Project Brief they can work from. It surfaces conflicting instructions early, asks the client for missing decisions, and keeps each confirmed requirement tied to the material that supports it.
 
-[Open the live app](https://briefready-arnav-k99.netlify.app/) · [GitHub Actions](https://github.com/Arnav-K99/Briefready/actions/workflows/integration.yml)
+[Open the live app](https://briefready-arnav-k99.netlify.app/) · [GitHub Actions](https://github.com/Arnav-K99/BriefReady-Round-3/actions/workflows/integration.yml)
 
 
 ## Try it
